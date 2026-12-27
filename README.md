@@ -15,9 +15,9 @@ Open `qrng.ipynb` in Google Colab, or install the dependencies locally:
 ## Results
 | Bits | % ones |
 |------|--------|
-| 100 | add yours |
-| 1,000 | add yours |
-| 100,000 | add yours |
+| 100 | 52.00% ones|
+| 1,000 | 50.00% ones |
+| 100,000 | 50.07% ones |
 
 ## Limitations
 - Runs on a simulator, so the randomness is pseudorandom.
